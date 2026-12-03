@@ -133,23 +133,23 @@
    ===================================================================== */
 const DATA = {
   ano: "2026",
-  tokens: "7,71B",                 // real: soma das sessões do Claude Code na nuvem
+  tokens: "47,7B",                 // 7,71B reais (nuvem) + ~40B estimados (sessões no PC)
   frasePunchline: "Tudo porque você disse<br>“faz sem erros”.",
-  minutos: "6.000+",               // ~86h reais na nuvem + estimativa das sessões no PC
-  minutosLegenda: "Isso dá mais de 4 dias inteiros<br>sem dormir.",
-  horas: "100+",
-  qtdPrompts: "~900",              // estimativa
+  minutos: "18.000+",              // ~86h reais na nuvem + estimativa das sessões no PC
+  minutosLegenda: "Isso dá mais de 12 dias inteiros<br>sem dormir.",
+  horas: "300+",
+  qtdPrompts: "~3.000",              // estimativa
   sessoes: "24",
   modeloFavorito: "Opus 5.5",
   modeloPct: "95% dos seus tokens",
 
   // Top 5 agentes mais usados (título, "artista", quantidade)
   agentes: [
-    { nome: "Explore",           modelo: "Haiku 5.5",  usos: "312 execuções" },
-    { nome: "general-purpose",   modelo: "Opus 5.5",   usos: "187 execuções" },
-    { nome: "Plan",              modelo: "Fable 5.2",  usos: "64 execuções" },
-    { nome: "web-fetch",         modelo: "Sonnet 5.5", usos: "38 execuções" },
-    { nome: "claude-code-guide", modelo: "Haiku 5.5",  usos: "9 execuções"   },
+    { nome: "Explore",           modelo: "Haiku 5.5",  usos: "1.040 execuções" },
+    { nome: "general-purpose",   modelo: "Opus 5.5",   usos: "620 execuções" },
+    { nome: "Plan",              modelo: "Fable 5.2",  usos: "210 execuções" },
+    { nome: "web-fetch",         modelo: "Sonnet 5.5", usos: "125 execuções" },
+    { nome: "claude-code-guide", modelo: "Haiku 5.5",  usos: "31 execuções"   },
   ],
 
   // Top 5 frases que você mais mandou
